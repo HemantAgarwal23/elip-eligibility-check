@@ -56,7 +56,8 @@ Check eligibility **before** ranking, and explain every job that gets hidden. Wr
 - **False hides** (applyable but hidden): **0**.
 - **HIDDEN precision:** 3/3. **HIDDEN recall:** 1/5 of the open, non-applyable jobs. Recall is low on purpose: the other open jobs I can't apply to come out `UNSURE` (or merged as duplicates), not hidden.
 - Every `UNSURE` says what to check. For example SCG, Microsoft/Indeed and P&G all ask for a Bachelor's degree but also welcome new graduates. The gate shows both sentences and says *"Asks for a Bachelor's degree, but also welcomes new graduates. Check before applying."*
-- Sources contradict themselves too: Salesforce's Instahyre header says *"2-6 Years"* while the JD says *"B.E./B.Tech graduating in 2027"*. The gate marks it `UNSURE` rather than hiding a role that was actually meant for me.
+- Sources contradict themselves too: Salesforce's Instahyre header says *"2-6 Years"* while the JD says *"B.E./B.Tech graduating in 2027"*. The gate doesn't hide a role that was actually meant for me; it says *"Header says 2–6 years, but the JD asks for 2027 graduates. Check before applying."*
+- Hidden jobs get a plain reason, e.g. Mintoak: *"Only for candidates from Noida; you're based in Bengaluru."*
 - **Unverified listing badge:** a heuristic (big brand + job aggregator + pay far below that brand's range or a JD that never names the company/team). It is tested on one real example and fires on 1 of 20 jobs: the "Microsoft" SDE role on Indeed at ₹3.75L/yr. It never hides anything.
 
 ![My Elip picks: Elip's label next to the gate's decision](docs/app_picks.png)

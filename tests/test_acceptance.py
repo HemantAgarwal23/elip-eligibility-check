@@ -20,7 +20,7 @@ PROFILE = load_profile()
 def gate(job_id):
     job = JOBS[job_id]
     fields, _ = extract(load_jd(job), job.id, job.title, allow_api=False)
-    return decide(PROFILE, fields, job.posted_date or job.status_checked_on)
+    return decide(PROFILE, fields, job.posted_date or job.status_checked_on, load_jd(job))
 
 
 @pytest.fixture(scope="module")
@@ -47,7 +47,8 @@ def test_scg_completed_degree():
 
 def test_mintoak_hidden_noida():
     d = gate("mintoak-python-intern")
-    assert d.status == "HIDDEN" and "from noida only" in d.reason.lower()
+    assert d.status == "HIDDEN"
+    assert d.reason == "Only for candidates from Noida; you're based in Bengaluru."
 
 
 def test_bofa_eligible_but_closed(rows):
@@ -117,3 +118,10 @@ def test_unverified_badge_microsoft(rows):
     assert not rows["arthrex-data-engineer-intern"].unverified
     assert not rows["ibm-research-intern"].unverified   # Elip-summary JD: no badge
     assert [i for i, x in rows.items() if x.unverified] == ["microsoft-indeed-sde"]
+
+
+def test_salesforce_experience_vs_grad_year_conflict():
+    d = gate("salesforce-amts")
+    assert d.status == "UNSURE"
+    assert d.reason == "Header says 2–6 years, but the JD asks for 2027 graduates. Check before applying."
+    assert len(evidence_parts(d.evidence)) == 2

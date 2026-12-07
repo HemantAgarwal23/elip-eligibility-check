@@ -83,7 +83,7 @@ with tab_try:
                     st.warning("Live extraction is busy, try one of the examples.")
         if fields is not None:
             p = profile.model_copy(update={"graduation_year": int(grad), "degree_completed": done, "location": loc})
-            d = decide(p, fields, as_of)
+            d = decide(p, fields, as_of, jd)
             STYLE[d.status](f"### {d.status}\n{d.reason}")
             if d.evidence:
                 st.markdown("**Evidence from the JD**")
@@ -110,17 +110,19 @@ with tab_picks:
     st.caption("In the original audit (27 Nov), 3/10 picks were applyable. By 7 Dec most had closed.")
 
     df = pd.DataFrame([{
-        "Batch": r.job.elip_batch, "#": r.job.elip_rank, "Job": f"{r.job.company}: {r.job.title}",
+        "Batch": date.fromisoformat(r.job.elip_batch).strftime("%d %b").lstrip("0"), "#": r.job.elip_rank, "Job": f"{r.job.company}: {r.job.title}",
+        "Flag": "⚠ Unverified listing" if r.unverified else "",
         "Elip label": r.job.elip_label,
         "Status": r.status_note,
         "Gate": r.decision.status,
         "Shown?": f"no ({r.excluded})" if r.excluded else "shown",
         "Reason": r.decision.reason,
-        "Listing": f"⚠ {BADGE}" if r.unverified else "",
         "Can apply (label)": "yes" if r.can_apply else "no",
     } for r in sorted(rows, key=lambda r: (r.job.elip_batch, r.job.elip_rank))])
     st.dataframe(df, hide_index=True, width="stretch", height=35 * (len(df) + 1) + 3,
                  column_config={"Reason": st.column_config.TextColumn(width="large"),
-                                "Listing": st.column_config.TextColumn(width="medium")})
+                                "Batch": st.column_config.TextColumn(width=60),
+                                "Flag": st.column_config.TextColumn(width=165, help=BADGE)})
+    st.caption(f"⚠ Unverified listing = {BADGE.split(': ', 1)[1]}. A heuristic: never hides a job.")
     st.caption(f"Extraction: {rows[0].model} · prompt {rows[0].prompt_version}, temperature 0. "
                "Closed/removed status checked by hand on 7 Dec 2026.")

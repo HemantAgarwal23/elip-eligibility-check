@@ -9,7 +9,7 @@ import re
 from datetime import date
 
 from src.dedupe import norm_city
-from src.extract import evidence_parts
+from src.extract import EVIDENCE_SEP, evidence_parts
 from src.schema import Decision, Field, JobFields, Profile
 
 REGIONS = {"delhi ncr": {"delhi", "noida", "greater noida", "gurugram", "ghaziabad", "faridabad"}}
@@ -43,7 +43,20 @@ def _check(name: str, f: Field, mismatch: bool, reason: str):
     return Decision(status=status, reason=reason, evidence=f.evidence, rule=name)
 
 
-def decide(profile: Profile, fields: JobFields, posted_date: date | str) -> Decision:
+def _years(mn: int | None, mx: int | None) -> str:
+    fmt = lambda m: f"{m // 12}" if m % 12 == 0 else f"{m / 12:.1f}"   # noqa: E731
+    if mn is None:
+        return "some years"
+    return f"{fmt(mn)}–{fmt(mx)} years" if mx is not None and mx > mn else f"{fmt(mn)}+ years"
+
+
+def _in_header(evidence: str | None, jd: str, n: int = 3) -> bool:
+    head = " ".join([ln for ln in jd.splitlines() if ln.strip()][:n])
+    return bool(evidence) and all(p.strip() in head for p in evidence_parts(evidence))
+
+
+def decide(profile: Profile, fields: JobFields, posted_date: date | str, jd: str | None = None) -> Decision:
+    """jd (optional) only refines wording, e.g. whether a conflicting line comes from the listing header."""
     as_of = date.fromisoformat(posted_date) if isinstance(posted_date, str) else posted_date
     g = profile.graduation_year
     you = year_of_study(g, as_of, profile.degree_completed)
@@ -72,15 +85,30 @@ def decide(profile: Profile, fields: JobFields, posted_date: date | str) -> Deci
         degree_reason = f"Needs a completed degree; you graduate in {g}."
     results.append(_check("degree_completed", d, d.value is True and not profile.degree_completed, degree_reason))
 
-    mn = f.min_experience_months.value
-    results.append(_check("experience", f.min_experience_months,
-                          mn is not None and mn > profile.experience_months + 6,
-                          f"Needs {mn}+ months of experience; you have {profile.experience_months}."))
+    mn, mx = f.min_experience_months.value, f.max_experience_months.value
+    exp_mismatch = mn is not None and mn > profile.experience_months + 6
+    # The same listing may also target your graduating batch (Salesforce: "2-6 Years" header vs "graduating in 2027").
+    gy, ys = f.grad_years_allowed, f.year_of_study_required
+    if gy.confidence != "low" and g in (gy.value or []):
+        target = gy
+    elif ys.confidence != "low" and ys.value in ("final", "any_student") and you != "graduated":
+        target = ys
+    else:
+        target = None
+    if exp_mismatch and target and f.min_experience_months.confidence != "low":
+        where = "Header" if jd and _in_header(f.min_experience_months.evidence, jd) else "One line"
+        who = f"{g} graduates" if target is gy else "students"
+        results.append(Decision(status="UNSURE", rule="experience",
+                                reason=f"{where} says {_years(mn, mx)}, but the JD asks for {who}. Check before applying.",
+                                evidence=EVIDENCE_SEP.join(x for x in (f.min_experience_months.evidence, target.evidence) if x)))
+    else:
+        results.append(_check("experience", f.min_experience_months, exp_mismatch,
+                              f"Needs {_years(mn, mx)} of experience; you have {profile.experience_months} months."))
 
     res = f.candidate_residency_required.value or []
     results.append(_check("residency", f.candidate_residency_required,
                           bool(_places(res) - COUNTRIES) and not (_places([profile.location]) & _places(res)),
-                          f'Only for candidates "from {" / ".join(res)} only"; you\'re based in {profile.location}.'))
+                          f"Only for candidates from {' / '.join(res)}; you're based in {profile.location}."))
 
     locs = f.locations.value or []
     onsite = f.work_mode.value == "onsite"

@@ -36,7 +36,7 @@ def evaluate(allow_api: bool = True) -> list[Row]:
         jd = load_jd(job)
         fields, meta = extract(jd, job.id, job.title, allow_api=allow_api)
         flags = unverified_reasons(job.company, job.source, jd, fields.stipend_or_salary.value, fields.employment_type.value)
-        d = decide(profile, fields, job.posted_date or job.status_checked_on)
+        d = decide(profile, fields, job.posted_date or job.status_checked_on, jd)
         if job.status in ("closed", "removed"):
             excluded = job.status
         elif job.id in dup_of:
