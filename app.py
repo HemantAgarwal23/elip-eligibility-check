@@ -76,7 +76,7 @@ with tab_try:
         except LookupError:
             if st.session_state.get("live_jd") == jd or st.button("Check eligibility (live extraction)", type="primary"):
                 try:
-                    with st.spinner("Reading the JD..."):
+                    with st.spinner("Reading the JD (first time takes ~25s)…"):
                         fields, meta = live_extract(jd)
                     st.session_state["live_jd"] = jd
                 except Exception as e:
@@ -99,31 +99,35 @@ with tab_try:
 with tab_picks:
     rows = picks()
     batches = sorted({r.job.elip_batch for r in rows})
+    short = lambda iso: date.fromisoformat(iso).strftime("%d %b").lstrip("0")   # noqa: E731  "2026-11-27" -> "27 Nov"
     cols = st.columns(len(batches))
     for col, b in zip(cols, batches):
         rs = [r for r in rows if r.job.elip_batch == b]
         elig = [r for r in rs if r.excluded is None and r.decision.status == "ELIGIBLE"]
         unsure = [r for r in rs if r.excluded is None and r.decision.status == "UNSURE"]
-        col.metric(f"Batch {b}: Elip's picks applyable", f"{sum(r.can_apply for r in rs)}/{len(rs)}")
+        col.metric(f"{short(b)}: Elip's picks applyable", f"{sum(r.can_apply for r in rs)}/{len(rs)}")
         col.metric("Gate says ELIGIBLE: applyable", f"{sum(r.can_apply for r in elig)}/{len(elig)}",
                    help="When the gate says ELIGIBLE, you can apply.")
         col.caption(f"Plus {len(unsure)} UNSURE shown with a reason to check.")
     st.caption("In the original audit (27 Nov), 3/10 picks were applyable. By 7 Dec most had closed.")
 
     df = pd.DataFrame([{
-        "Batch": date.fromisoformat(r.job.elip_batch).strftime("%d %b").lstrip("0"), "#": r.job.elip_rank, "Job": f"{r.job.company}: {r.job.title}",
+        "Job": f"{r.job.company}: {r.job.title}",
+        "Gate": r.decision.status,
+        "Reason": r.decision.reason,
         "Flag": "⚠ Unverified listing" if r.unverified else "",
         "Elip label": r.job.elip_label,
         "Status": r.status_note,
-        "Gate": r.decision.status,
         "Shown?": f"no ({r.excluded})" if r.excluded else "shown",
-        "Reason": r.decision.reason,
         "Can apply (label)": "yes" if r.can_apply else "no",
+        "Batch": short(r.job.elip_batch), "#": r.job.elip_rank,
     } for r in sorted(rows, key=lambda r: (r.job.elip_batch, r.job.elip_rank))])
     st.dataframe(df, hide_index=True, width="stretch", height=35 * (len(df) + 1) + 3,
-                 column_config={"Reason": st.column_config.TextColumn(width="large"),
-                                "Batch": st.column_config.TextColumn(width=60),
-                                "Flag": st.column_config.TextColumn(width=165, help=BADGE)})
+                 column_config={"Job": st.column_config.TextColumn(width=300),
+                                "Gate": st.column_config.TextColumn(width=80),
+                                "Reason": st.column_config.TextColumn(width=560),
+                                "Flag": st.column_config.TextColumn(width=165, help=BADGE),
+                                "Batch": st.column_config.TextColumn(width=60)})
     st.caption(f"⚠ Unverified listing = {BADGE.split(': ', 1)[1]}. A heuristic: never hides a job.")
     st.caption(f"Extraction: {rows[0].model} · prompt {rows[0].prompt_version}, temperature 0. "
                "Closed/removed status checked by hand on 7 Dec 2026.")
