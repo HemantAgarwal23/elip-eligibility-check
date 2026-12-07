@@ -1,0 +1,1194 @@
+{
+ "google-fde-intern-2027": {
+  "key": "6861c11895718603f6e5b11b524f3ab0ee32e9dda60d5dfaa81fb321ed2f7ff8",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": "penultimate",
+    "confidence": "high",
+    "evidence": "Enrolled in the [penultimate academic year] of a Bachelor's or Master's degree."
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Currently pursuing a Bachelor's or Master's degree in Computer Science, Engineering, or a related technical field."
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Bengaluru, Karnataka, India · On-site · Internship"
+   },
+   "locations": {
+    "value": [
+     "Bengaluru"
+    ],
+    "confidence": "high",
+    "evidence": "Bengaluru, Karnataka, India · On-site · Internship"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Bengaluru, Karnataka, India · On-site · Internship"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "microsoft-indeed-sde": {
+  "key": "f34f5795a2e7b7b54f4fbe3528e11bf49c117a02fa1486a3e4cfc9530a3c85df",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": true,
+    "confidence": "medium",
+    "evidence": "Bachelor's or Master's degree in Computer Science, Information Technology, or a related field. | Fresh graduates and candidates with up to 2 years of experience are welcome."
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "Experience: 0–2 Years"
+   },
+   "max_experience_months": {
+    "value": 24,
+    "confidence": "high",
+    "evidence": "Experience: 0–2 Years"
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "high",
+    "evidence": "Employment Type: Full-Time"
+   },
+   "locations": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "work_mode": {
+    "value": "remote",
+    "confidence": "high",
+    "evidence": "Work Location: Remote"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": "₹3,75,000 a year",
+    "confidence": "high",
+    "evidence": "Remote · Permanent · From ₹3,75,000 a year"
+   }
+  }
+ },
+ "google-fde-internship": {
+  "key": "10069c8f3c4c09734bb534296d52507b2ae1198878265cecd3764ff72b5ec86f",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": "penultimate",
+    "confidence": "high",
+    "evidence": "Enrolled in the penultimate academic year of a Bachelor's or Master's degree."
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Currently pursuing a Bachelor's or Master's degree in Computer Science, Engineering, or a related technical field."
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Forward Deployed Engineer Internship"
+   },
+   "locations": {
+    "value": [
+     "Bangalore"
+    ],
+    "confidence": "high",
+    "evidence": "Bangalore · In Office · Internship"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Bangalore · In Office · Internship"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "salesforce-amts": {
+  "key": "a229a08ed3ca570a4e6d0c0c0ec2b6f4f389890638659eb4147dcf5acf2cc3f9",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": [
+     2027
+    ],
+    "confidence": "high",
+    "evidence": "B.E./B.Tech graduating in 2027 in Computer Science, Electrical, Electronics, or equivalent fields with specialization in computer science."
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "B.E./B.Tech graduating in 2027 in Computer Science, Electrical, Electronics, or equivalent fields with specialization in computer science."
+   },
+   "min_experience_months": {
+    "value": 24,
+    "confidence": "medium",
+    "evidence": "Bangalore, Hyderabad · 2-6 Years (as shown in the Instahyre header)"
+   },
+   "max_experience_months": {
+    "value": 72,
+    "confidence": "medium",
+    "evidence": "Bangalore, Hyderabad · 2-6 Years (as shown in the Instahyre header)"
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "low",
+    "evidence": null
+   },
+   "locations": {
+    "value": [
+     "Bangalore",
+     "Hyderabad"
+    ],
+    "confidence": "high",
+    "evidence": "Bangalore, Hyderabad · 2-6 Years (as shown in the Instahyre header)"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "airbus-cyber-data-intern": {
+  "key": "815162433ece3d8f5f92acd8f5e6b01cd8ae312c40f7aaf2fed4702cc163b123",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Internship (6 months)"
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Internship (6 months)"
+   },
+   "locations": {
+    "value": [
+     "Bengaluru"
+    ],
+    "confidence": "high",
+    "evidence": "Bengaluru (Bangalore Area) · On-site · Internship (6 months)"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Bengaluru (Bangalore Area) · On-site · Internship (6 months)"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "accenture-ds-associate": {
+  "key": "96de49215632d1c6517bd5b0e6659ca42971670225e29b414fefbeb84f7056be",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "Experience: 0–2 years"
+   },
+   "max_experience_months": {
+    "value": 24,
+    "confidence": "high",
+    "evidence": "Experience: 0–2 years"
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "high",
+    "evidence": "Bengaluru · On-site · Full-time · Experience: 0–2 years"
+   },
+   "locations": {
+    "value": [
+     "Bengaluru"
+    ],
+    "confidence": "high",
+    "evidence": "Bengaluru · On-site · Full-time · Experience: 0–2 years"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Bengaluru · On-site · Full-time · Experience: 0–2 years"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "visa-swe-intern": {
+  "key": "1ce2ba9dde4f8f6be39165187622ef6a361cadc5d58093502ebb1f8e76fc1423",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": "any_student",
+    "confidence": "medium",
+    "evidence": "Eligibility: Undergraduate, Postgraduate, Engineering Students"
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Eligibility: Undergraduate, Postgraduate, Engineering Students"
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Software Engineer Internship"
+   },
+   "locations": {
+    "value": [
+     "Bangalore"
+    ],
+    "confidence": "high",
+    "evidence": "Bangalore · In Office · Internship"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Bangalore · In Office · Internship"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "scg-sde": {
+  "key": "18af0fc9661142177c773e9da1f6e7f9e37803573a870c7c1e042370817bcb10",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": true,
+    "confidence": "medium",
+    "evidence": "Bachelor's degree in Computer Science, Software Engineering, or related fields. | 0–3 years of software development experience; new graduates are welcome."
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "0–3 years of software development experience; new graduates are welcome."
+   },
+   "max_experience_months": {
+    "value": 36,
+    "confidence": "high",
+    "evidence": "0–3 years of software development experience; new graduates are welcome."
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "high",
+    "evidence": "Mumbai Metropolitan Region · On-site · Full-time"
+   },
+   "locations": {
+    "value": [
+     "Mumbai"
+    ],
+    "confidence": "high",
+    "evidence": "Mumbai Metropolitan Region · On-site · Full-time"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Mumbai Metropolitan Region · On-site · Full-time"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "arthrex-data-engineer-intern": {
+  "key": "9f92b70411b4de2a97e3e84fed46bed4d93cad4ef4b3d959788f8b6ae3f8b117",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Data Engineer- Intern"
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "0-6 Months · Pune · Full-Time"
+   },
+   "max_experience_months": {
+    "value": 6,
+    "confidence": "high",
+    "evidence": "0-6 Months · Pune · Full-Time"
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Data Engineer- Intern"
+   },
+   "locations": {
+    "value": [
+     "Pune"
+    ],
+    "confidence": "high",
+    "evidence": "0-6 Months · Pune · Full-Time"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "yellowai-sde-intern": {
+  "key": "86f6e93a8cb8b500d1e8270b2943d624338262fa334e510ae645e05eed8f6c6b",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": "any_student",
+    "confidence": "high",
+    "evidence": "Currently pursuing a bachelor's or master's degree in computer science, engineering, or a related field."
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Currently pursuing a bachelor's or master's degree in computer science, engineering, or a related field."
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "SDE Intern (Internship)"
+   },
+   "locations": {
+    "value": [
+     "Bangalore"
+    ],
+    "confidence": "high",
+    "evidence": "Bangalore"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": "Rs. 22,000 per month",
+    "confidence": "high",
+    "evidence": "Stipend: Rs. 22,000 per month"
+   }
+  }
+ },
+ "pg-data-engineer-instahyre": {
+  "key": "ce69927c82917f9a5530fba56aedfcc33d4224e0b62844ccb5eb79a359bdcf93",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": true,
+    "confidence": "medium",
+    "evidence": "Bachelor's degree in computer science, Engineering, Information Technology, or a related technical field, or equivalent practical experience. | Fresh graduate or early-career professional with a strong technical foundation."
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "0-4 Years"
+   },
+   "max_experience_months": {
+    "value": 48,
+    "confidence": "high",
+    "evidence": "0-4 Years"
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "high",
+    "evidence": "Full time"
+   },
+   "locations": {
+    "value": [
+     "Mumbai"
+    ],
+    "confidence": "high",
+    "evidence": "Mumbai · 0-4 Years (Instahyre listing)"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "avendus-tech-intern": {
+  "key": "8fb1a5f50d58a27b327d63688c1433f4f6f8e0697db5391a11cffb3c3a5828ed",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "- Pursuing or recently completed B.E./B.Tech/MCA/M.Sc. in CS, IT or a related field"
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Technology - Intern"
+   },
+   "locations": {
+    "value": [
+     "Mumbai"
+    ],
+    "confidence": "high",
+    "evidence": "Location: Mumbai, BKC (Work from Office)"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Location: Mumbai, BKC (Work from Office)"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "pg-data-engineer-linkedin": {
+  "key": "08a1eb492e1037e131ce5d548a1918c6f9fa370790e2a0a2b53fe263b12d69b8",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": true,
+    "confidence": "medium",
+    "evidence": "Bachelor's degree in computer science, Engineering, Information Technology, or a related technical field, or equivalent practical experience. | Fresh graduate or early-career professional with a strong technical foundation. Relevant internships, academic projects, or professional experience in programming or software development are a plus."
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "medium",
+    "evidence": "Fresh graduate or early-career professional with a strong technical foundation. Relevant internships, academic projects, or professional experience in programming or software development are a plus."
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "high",
+    "evidence": "Job Schedule\nFull time"
+   },
+   "locations": {
+    "value": [
+     "Mumbai"
+    ],
+    "confidence": "high",
+    "evidence": "Job Location\nMUMBAI GENERAL OFFICE"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "gehealthcare-intern": {
+  "key": "2936d7265ff67357ed653cd9762b81ddb0e6f6cf20292dc3144350c60b59ed07",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "medium",
+    "evidence": "70% or 7 CGPA aggregate in the current degree."
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "The intern works on projects in the next gen visualization platform Software/Hardware development teams."
+   },
+   "locations": {
+    "value": [
+     "Bengaluru"
+    ],
+    "confidence": "high",
+    "evidence": "Bengaluru, Karnataka, India · On-site · Posted ~6 days before 7 Dec 2026"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Bengaluru, Karnataka, India · On-site · Posted ~6 days before 7 Dec 2026"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "accenture-fullstack-agents": {
+  "key": "fa9aa3be363f575a0b39f9e0bf762a9f0b6ded42cd73791389c328d8811c2af4",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "medium",
+    "evidence": "Bangalore · 0-4 Years (Instahyre listing)"
+   },
+   "max_experience_months": {
+    "value": 48,
+    "confidence": "medium",
+    "evidence": "Bangalore · 0-4 Years (Instahyre listing)"
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "low",
+    "evidence": "Bangalore · 0-4 Years (Instahyre listing)"
+   },
+   "locations": {
+    "value": [
+     "Bangalore"
+    ],
+    "confidence": "high",
+    "evidence": "Bangalore · 0-4 Years (Instahyre listing)"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ },
+ "bofa-swe-apprentice": {
+  "key": "607ea01f15fb3da826add371b1104879885388c4d39933e3d1aa592486073cc1",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": [
+     2027
+    ],
+    "confidence": "high",
+    "evidence": "Educational Qualifications: Eligible final-year students from the Class of 2027 only."
+   },
+   "year_of_study_required": {
+    "value": "final",
+    "confidence": "high",
+    "evidence": "Educational Qualifications: Eligible final-year students from the Class of 2027 only."
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Educational Qualifications: Eligible final-year students from the Class of 2027 only."
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "Work Experience: No work experience; freshers only."
+   },
+   "max_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "Work Experience: No work experience; freshers only."
+   },
+   "employment_type": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "locations": {
+    "value": [
+     "Mumbai",
+     "Chennai",
+     "Gurugram",
+     "Hyderabad",
+     "GIFT City"
+    ],
+    "confidence": "high",
+    "evidence": "Students should be open to joining any of our five locations: Mumbai, Chennai, Gurugram, Hyderabad, or GIFT City."
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": [
+     "India"
+    ],
+    "confidence": "high",
+    "evidence": "Students with Indian citizenship and residing in India."
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "wsp-ai-engineer": {
+  "key": "b6f7318565e470c35832f48eabc4c1133db1bc9acf14580ea9f3b177dbf05519",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "Bangalore, Noida · 0-4 Years (Instahyre header)"
+   },
+   "max_experience_months": {
+    "value": 48,
+    "confidence": "high",
+    "evidence": "Bangalore, Noida · 0-4 Years (Instahyre header)"
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "medium",
+    "evidence": "WSP is seeking an AI Engineer to develop and support production-oriented Generative AI solutions for the Middle East AI portfolio from the Bengaluru GCC."
+   },
+   "locations": {
+    "value": [
+     "Bangalore",
+     "Noida"
+    ],
+    "confidence": "high",
+    "evidence": "Bangalore, Noida · 0-4 Years (Instahyre header)"
+   },
+   "work_mode": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   }
+  }
+ },
+ "mintoak-python-intern": {
+  "key": "b8e5e9478f46c74a8c39c18697b88f207cae9fd239018ce41be370ed29b949a2",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Python Development - Internship"
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "high",
+    "evidence": "7. Experience: 0–1 year (Internship/Fresher)"
+   },
+   "max_experience_months": {
+    "value": 12,
+    "confidence": "high",
+    "evidence": "7. Experience: 0–1 year (Internship/Fresher)"
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Python Development - Internship"
+   },
+   "locations": {
+    "value": [
+     "Noida"
+    ],
+    "confidence": "high",
+    "evidence": "Noida · Internship · Start: Immediately · Duration: 6 Months · Stipend: ₹15,000/month · Apply by 2 Jan '27 · Posted ~4 days before 7 Dec 2026"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "1. are available for full time (in-office) internship"
+   },
+   "candidate_residency_required": {
+    "value": [
+     "Noida"
+    ],
+    "confidence": "high",
+    "evidence": "4. are from Noida only"
+   },
+   "stipend_or_salary": {
+    "value": "₹15,000/month",
+    "confidence": "high",
+    "evidence": "Noida · Internship · Start: Immediately · Duration: 6 Months · Stipend: ₹15,000/month · Apply by 2 Jan '27 · Posted ~4 days before 7 Dec 2026"
+   }
+  }
+ },
+ "synq-junior-fde": {
+  "key": "b54153269634fb625f99f011a4f940e6cd6191ab7e7310002cdf2c20e68f47c2",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "high",
+    "evidence": "Recent graduates and candidates with up to two years of experience are welcome; a specific degree is not required."
+   },
+   "min_experience_months": {
+    "value": 0,
+    "confidence": "medium",
+    "evidence": "Recent graduates and candidates with up to two years of experience are welcome; a specific degree is not required."
+   },
+   "max_experience_months": {
+    "value": 24,
+    "confidence": "medium",
+    "evidence": "Recent graduates and candidates with up to two years of experience are welcome; a specific degree is not required."
+   },
+   "employment_type": {
+    "value": "full-time",
+    "confidence": "high",
+    "evidence": "Type: Full-time"
+   },
+   "locations": {
+    "value": [
+     "Gurugram"
+    ],
+    "confidence": "high",
+    "evidence": "Location: Gurugram, with visits to customer sites"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Gurgaon · In office · Full Time · ₹50,000 – ₹70,000 · No equity · 1 year of exp (Wellfound header) · Posted ~4 days before 7 Dec 2026"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "low",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": "₹50,000 – ₹70,000",
+    "confidence": "high",
+    "evidence": "Gurgaon · In office · Full Time · ₹50,000 – ₹70,000 · No equity · 1 year of exp (Wellfound header) · Posted ~4 days before 7 Dec 2026"
+   }
+  }
+ },
+ "ibm-research-intern": {
+  "key": "3e5b56374c6e97d48a8589d405a7adb94aa55464e915930ee2c53d81511ef358",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "v3",
+  "fields": {
+   "grad_years_allowed": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "year_of_study_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "degree_completed_required": {
+    "value": false,
+    "confidence": "medium",
+    "evidence": "Works as an AI research intern at a technology company."
+   },
+   "min_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "max_experience_months": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "employment_type": {
+    "value": "internship",
+    "confidence": "high",
+    "evidence": "Gurugram · On-site · Internship"
+   },
+   "locations": {
+    "value": [
+     "Gurugram"
+    ],
+    "confidence": "high",
+    "evidence": "Gurugram · On-site · Internship"
+   },
+   "work_mode": {
+    "value": "onsite",
+    "confidence": "high",
+    "evidence": "Gurugram · On-site · Internship"
+   },
+   "candidate_residency_required": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   },
+   "stipend_or_salary": {
+    "value": null,
+    "confidence": "high",
+    "evidence": null
+   }
+  }
+ }
+}

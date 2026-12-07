@@ -1,0 +1,19 @@
+Cyber Security Data Intern
+Airbus
+Bengaluru (Bangalore Area) · On-site · Internship (6 months)
+NOTE: The original Workday listing now shows "The page you are looking for doesn't exist" (checked 7 Dec 2026).
+The text below is the job summary as shown on Elip's job card, since the original listing has been removed.
+
+Works as a cyber data engineering intern at a company that builds aircraft and aerospace systems. Builds and monitors cybersecurity data pipelines, knowledge graphs, and risk intelligence systems using Python, Neo4j, and Eccenca CMEM. Applies Linux and Git to support platform operations and documentation.
+
+What you'd do
+Build and monitor cybersecurity ETL pipelines
+Engineer knowledge graphs and ontologies
+Prepare risk reports and monitor data health
+
+They'll screen for
+Python for ETL pipelines
+Eccenca CMEM and Neo4j
+OpenShift container diagnostics
+
+Skills: Python, Git, Neo4j, Eccenca CMEM

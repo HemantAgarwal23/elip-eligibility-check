@@ -1,0 +1,33 @@
+Forward Deployed Engineer Intern, 2027
+Google
+Bengaluru, Karnataka, India · On-site · Internship
+
+Minimum qualifications:
+
+Currently pursuing a Bachelor's or Master's degree in Computer Science, Engineering, or a related technical field.
+Enrolled in the [penultimate academic year] of a Bachelor's or Master's degree.
+Experience in Python programming language, and data structures and algorithms.
+Experience taking production-grade AI-driven solutions from conception to launch and architecting AI systems on cloud platforms (e.g., Google Cloud Platform).
+Experience building pipelines for structured and unstructured data using both vector databases and RAG-like architectures to power enterprise AI solutions.
+
+Preferred qualifications:
+
+Experience implementing multi-agent systems using frameworks (e.g., LangGraph, CrewAI, ADK) and complex patterns (e.g., ReAct, self-reflection, hierarchical delegation).
+Experience leading technical discovery sessions.
+Knowledge of Large Language Model (LLM) native metrics (e.g., tokens/sec, cost-per-request) and techniques for optimizing state management and granular tracing.
+
+About The Job
+
+It's an exciting time to join our Google Cloud Consulting team, leading the AI and cloud revolution for businesses worldwide. In this role, you'll work hand-in-hand with our customers as an embedded builder, bridging the gap between frontier AI products and production-grade reality. We are looking for early-career, high-agency engineers with a founder's mindset. Moving beyond high-level architecture, you will code, debug, and jointly ship bespoke agentic solutions directly within customer environments while helping solve integration, data readiness, and state-management challenges. Joining a collaborative culture with direct access to Google's engineering minds, you will act as an innovator-builder, providing white-glove deployment of complex AI systems and serving as a critical feedback loop to shape Google Cloud's future product roadmap.
+
+Google Cloud accelerates every organization's ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google's technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.
+
+Responsibilities
+
+Scale rapid proofs-of-concept into robust, production-grade multi-agent workflows and cloud solutions.
+Write pristine, efficient code and enforce rigorous standards in code reviews.
+Build secure APIs and data pipelines connecting Google AI and cloud tech to enterprise infrastructure.
+Develop high-performance evaluation and debugging frameworks to guarantee system accuracy, safety, and low latency. Partner with client engineering teams to foster Google-grade development practices and ensure long-term adoption.
+Translate field insights and roadblocks into formal feature requests and reusable core modules. Drive full-stack project priorities and infrastructure challenges end-to-end with enthusiasm and accountability.
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer.

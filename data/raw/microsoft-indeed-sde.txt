@@ -1,0 +1,71 @@
+Software Developer
+Microsoft (as listed on Indeed)
+Remote · Permanent · From ₹3,75,000 a year
+Benefits: Food provided, Cell phone reimbursement, Flexible schedule
+
+Job Description – Software Development Engineer I (SDE-1)
+
+Role: Software Development Engineer I
+Experience: 0–2 Years
+Employment Type: Full-Time
+Department: Engineering
+
+About the Role
+
+We are looking for a motivated Software Development Engineer I to join our engineering team. The ideal candidate should have a strong foundation in data structures, algorithms, programming fundamentals, and software development principles.
+
+You will work alongside experienced engineers to design, develop, test, debug, and maintain scalable software applications.
+
+Key Responsibilities
+
+Design, develop, and maintain scalable software applications.
+Write clean, efficient, reusable, and maintainable code.
+Build and integrate RESTful APIs and backend services.
+Develop responsive frontend interfaces and user experiences.
+Work with relational and NoSQL databases.
+Identify and resolve bugs, performance issues, and technical challenges.
+Participate in code reviews and technical discussions.
+Collaborate with product managers, designers, and engineering teams.
+Write unit tests and maintain software quality.
+Learn and implement new technologies and engineering best practices.
+
+Required Technical Skills
+
+Strong proficiency in at least one programming language: Java, JavaScript, Python, C++, or Go.
+Understanding of Data Structures and Algorithms.
+Knowledge of Object-Oriented Programming (OOP).
+Understanding of DBMS, SQL, and database fundamentals.
+Knowledge of Operating Systems and Computer Networks.
+Familiarity with Git and version control.
+Understanding of REST APIs and software development lifecycle.
+Basic knowledge of debugging, testing, and problem-solving.
+
+Preferred Skills
+
+Experience with React.js, Next.js, Node.js, or similar frameworks.
+Familiarity with MongoDB, PostgreSQL, or MySQL.
+Understanding of Docker, cloud platforms, and CI/CD.
+Knowledge of system design fundamentals.
+Experience building personal, academic, or production-level projects.
+
+Educational Qualifications
+
+Bachelor's or Master's degree in Computer Science, Information Technology, or a related field.
+Fresh graduates and candidates with up to 2 years of experience are welcome.
+
+What We Look For
+
+Strong analytical and problem-solving abilities.
+Willingness to learn and adapt to new technologies.
+Good communication and teamwork skills.
+Ownership, accountability, and attention to detail.
+Passion for building reliable and scalable software products.
+
+Pay: From ₹375,000.00 per year
+
+Benefits:
+Cell phone reimbursement
+Flexible schedule
+Food provided
+
+Work Location: Remote

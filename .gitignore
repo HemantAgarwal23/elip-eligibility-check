@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.cache/
+.venv/
+.pytest_cache/
+.streamlit/secrets.toml
+BUILD_PLAN.md

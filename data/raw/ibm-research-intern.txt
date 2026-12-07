@@ -1,0 +1,23 @@
+IBM Research/Research Software - Intern
+IBM
+Gurugram · On-site · Internship
+NOTE: Elip's source link for this job is a Naukri apply endpoint, not a readable job page. The text below is the job summary as shown on Elip's job card.
+
+Works as an AI research intern at a technology company. Builds and evaluates agentic AI systems and foundation models for enterprise applications, applying Python, PyTorch and machine learning. Uses research papers and controlled experiments to develop AI methods.
+
+What you'd do
+Build agentic AI systems
+Develop AI methods through experiments
+Work with real-world datasets
+
+They'll screen for
+Python
+PyTorch
+Machine learning
+
+Perks
+Mentorship on current lab projects
+Industry experience
+World-class technologies
+
+Skills: Python, Machine Learning, PyTorch, Agentic AI

@@ -1,0 +1,43 @@
+Python Development - Internship
+Mintoak Innovations Private Limited
+Noida · Internship · Start: Immediately · Duration: 6 Months · Stipend: ₹15,000/month · Apply by 2 Jan '27 · Posted ~4 days before 7 Dec 2026
+
+About the internship
+
+Selected intern's day-to-day responsibilities include:
+
+1. Assist in developing, testing, and maintaining Python-based applications and scripts.
+2. Write clean, efficient, and reusable Python code.
+3. Work with APIs and integrate third-party services.
+4. Assist in database operations, including writing basic SQL queries.
+5. Debug code, identify issues, and support troubleshooting.
+6. Work with Python frameworks such as Django or Flask.
+7. Handle data processing, validation, and basic automation tasks.
+8. Collaborate with senior developers on ongoing projects.
+9. Participate in code reviews and follow development best practices.
+10. Learn and implement new tools, technologies, and development techniques.
+
+Skill(s) required: Python, REST API
+
+Who can apply
+
+Only those candidates can apply who:
+
+1. are available for full time (in-office) internship
+2. can start the internship between 2nd Dec'26 and 6th Jan'27
+3. are available for duration of 6 months
+4. are from Noida only
+5. have relevant skills and interests
+
+Other requirements
+
+1. Basic knowledge of Python programming.
+2. Understanding of OOP concepts and data structures.
+3. Knowledge of SQL and databases.
+4. Basic understanding of REST APIs.
+5. Familiarity with Git and version control.
+6. Good problem-solving and communication skills.
+7. Experience: 0–1 year (Internship/Fresher)
+
+Perks: Certificate, 5 days a week
+Number of openings: 2

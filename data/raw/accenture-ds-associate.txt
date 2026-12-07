@@ -1,0 +1,22 @@
+S&C Global Network - AI - Hi Tech - Data Science Associate
+Accenture
+Bengaluru · On-site · Full-time · Experience: 0–2 years
+NOTE: The original Accenture listing (R00361602) now redirects to Accenture's general job search; the job has been removed.
+The text below is the job summary as shown on Elip's job card.
+
+Builds AI applications at a global consulting company. Develops LLM-powered applications and RAG solutions, tests conversational AI and agent workflows, and applies Generative AI fundamentals, prompt engineering, and APIs. Uses Python and SQL to integrate AI components with enterprise systems.
+
+What you'd do
+Develop LLM-powered applications
+Build RAG solutions
+Test conversational AI workflows
+
+They'll screen for
+Python, SQL, Generative AI
+Prompt engineering and APIs
+0-2 years related experience
+
+Good to have
+RAG fundamentals
+Agentic AI concepts
+LangChain/LangGraph exposure

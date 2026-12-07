@@ -1,0 +1,21 @@
+AI Engineer - P&B
+WSP
+Bangalore, Noida · 0-4 Years (Instahyre header)
+
+Job Description
+
+Function: Software Engineering → Backend Development, Full-Stack Development, Data Science & Analytics → Data Science / Machine Learning
+Skills: Gen AI, Generative AI, LLM, Python, RAG, Retrieval
+
+WSP is seeking an AI Engineer to develop and support production-oriented Generative AI solutions for the Middle East AI portfolio from the Bengaluru GCC. The role will work across AI products, agents, automation workflows and enterprise integrations, with emphasis on secure engineering, measurable quality and responsible AI.
+
+Responsibilities:
+
+Develop GenAI applications, agents and automation workflows using approved designs and engineering standards.
+Implement retrieval-augmented generation, function calling, structured outputs and prompt patterns to improve solution reliability and usability.
+Integrate AI components with enterprise systems, APIs, approved vector search services and governed data sources.
+Build and maintain ingestion, chunking, embedding, indexing and retrieval pipelines for structured and unstructured content.
+Create evaluation datasets and execute repeatable testing for accuracy, grounding, safety, latency and solution quality.
+Apply responsible AI controls including validation, guardrails, content filtering, traceability and human oversight.
+Develop clean, reusable and well-documented Python components and participate in code reviews.
+Support deployment, monitoring, incident resolution and continuous optimisation of AI solutions.

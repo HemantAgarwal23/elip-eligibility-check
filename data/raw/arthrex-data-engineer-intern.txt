@@ -1,0 +1,22 @@
+Data Engineer- Intern
+Arthrex India
+0-6 Months · Pune · Full-Time
+
+Internship – Primary & Secondary Skills
+
+Primary Skills (Must Have Skills)
+Strong programming skills in Python.
+Understanding of LLMs, transformer architectures, and RAG pipelines.
+Exposure to vector databases, LangChain, or LLM orchestration frameworks.
+Familiarity with data pre-processing, tokenization, and fine-tuning techniques for text or medical data.
+Curiosity to explore agentic AI frameworks.
+Awareness of healthcare data privacy and security compliance standards such as HIPAA and GDPR.
+Eagerness to learn and contribute to AI models designed for clinical and medical intelligence.
+
+Secondary Skills (Good to Have)
+Experience with cloud AI services (Azure ML Studio, AWS SageMaker, or Google Vertex AI).
+Understanding of Databricks notebooks and data pipeline orchestration is a plus.
+Strong analytical and communication skills with a collaborative
+
+Required Skills
+Data Pipeline Orchestration, Azure Machine Learning, Team Collaboration, Databricks, Google Vertex AI, Communication Skills, Analytical Skills, AWS SageMaker

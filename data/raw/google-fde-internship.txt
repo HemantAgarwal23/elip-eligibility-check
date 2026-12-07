@@ -1,0 +1,23 @@
+Forward Deployed Engineer Internship
+Google
+Bangalore · In Office · Internship
+Eligibility: Undergraduate, Postgraduate, Engineering Students
+Status on source (Unstop, checked 7 Dec 2026): Application Closed
+
+Google is hiring for the role of Forward Deployed Engineer Intern!
+
+Responsibilities of the Candidate:
+
+Scale rapid proofs-of-concept into robust, production-grade multi-agent workflows and cloud solutions.
+Write pristine, efficient code and enforce rigorous standards in code reviews.
+Build secure APIs and data pipelines connecting Google AI and cloud tech to enterprise infrastructure.
+Develop high-performance evaluation and debugging frameworks to guarantee system accuracy, safety, and low latency. Partner with client engineering teams to foster Google-grade development practices and ensure long-term adoption.
+Translate field insights and roadblocks into formal feature requests and reusable core modules. Drive full-stack project priorities and infrastructure challenges end-to-end with enthusiasm and accountability.
+
+Requirements:
+
+Currently pursuing a Bachelor's or Master's degree in Computer Science, Engineering, or a related technical field.
+Enrolled in the penultimate academic year of a Bachelor's or Master's degree.
+Experience in Python programming language, and data structures and algorithms.
+Experience taking production-grade AI-driven solutions from conception to launch and architecting AI systems on cloud platforms (e.g., Google Cloud Platform).
+Experience building pipelines for structured and unstructured data using both vector databases and RAG-like architectures to power enterprise AI solutions.

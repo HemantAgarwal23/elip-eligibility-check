@@ -1,0 +1,102 @@
+[
+  {
+    "id": "google-fde-intern-2027",
+    "can_apply": false,
+    "reason": "Needs penultimate-year students; I'm in final year (also closed now)"
+  },
+  {
+    "id": "microsoft-indeed-sde",
+    "can_apply": false,
+    "reason": "Full-time for graduates, and likely not a genuine Microsoft listing"
+  },
+  {
+    "id": "google-fde-internship",
+    "can_apply": false,
+    "reason": "Duplicate of the Google FDE intern role; penultimate year only; closed"
+  },
+  {
+    "id": "salesforce-amts",
+    "can_apply": false,
+    "reason": "Closed. Eligibility itself fits (B.E. 2027, CGPA 7+)"
+  },
+  {
+    "id": "airbus-cyber-data-intern",
+    "can_apply": false,
+    "reason": "Listing removed"
+  },
+  {
+    "id": "accenture-ds-associate",
+    "can_apply": false,
+    "reason": "Listing removed"
+  },
+  {
+    "id": "visa-swe-intern",
+    "can_apply": false,
+    "reason": "Closed"
+  },
+  {
+    "id": "scg-sde",
+    "can_apply": false,
+    "reason": "Full-time role needing a completed Bachelor's degree; I graduate in 2027"
+  },
+  {
+    "id": "arthrex-data-engineer-intern",
+    "can_apply": true,
+    "reason": ""
+  },
+  {
+    "id": "yellowai-sde-intern",
+    "can_apply": false,
+    "reason": "Closed"
+  },
+  {
+    "id": "pg-data-engineer-instahyre",
+    "can_apply": false,
+    "reason": "BORDERLINE: full-time role for fresh graduates; I can't join until 2027"
+  },
+  {
+    "id": "avendus-tech-intern",
+    "can_apply": true,
+    "reason": "Jan–Jun 2027 internship, pursuing B.E. allowed, Mumbai office"
+  },
+  {
+    "id": "pg-data-engineer-linkedin",
+    "can_apply": false,
+    "reason": "BORDERLINE: same as pg-data-engineer-instahyre"
+  },
+  {
+    "id": "gehealthcare-intern",
+    "can_apply": false,
+    "reason": "Closed; also only for partner colleges"
+  },
+  {
+    "id": "accenture-fullstack-agents",
+    "can_apply": true,
+    "reason": "No blockers stated (very short JD)"
+  },
+  {
+    "id": "bofa-swe-apprentice",
+    "can_apply": false,
+    "reason": "Closed. Eligibility itself fits (Class of 2027, B.E.)"
+  },
+  {
+    "id": "wsp-ai-engineer",
+    "can_apply": true,
+    "reason": "No blockers stated"
+  },
+  {
+    "id": "mintoak-python-intern",
+    "can_apply": false,
+    "reason": "Only candidates from Noida"
+  },
+  {
+    "id": "synq-junior-fde",
+    "can_apply": true,
+    "reason": "BORDERLINE: full-time, recent graduates welcome; check if a final-year student can join"
+  },
+  {
+    "id": "ibm-research-intern",
+    "can_apply": true,
+    "reason": "No blockers stated; status unknown"
+  }
+]

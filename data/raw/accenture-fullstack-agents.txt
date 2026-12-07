@@ -1,0 +1,11 @@
+Full Stack Engineer - Agents Copy 01
+Accenture
+Bangalore · 0-4 Years (Instahyre listing)
+NOTE: "Copy 01" is part of the title as published on the source; it looks like an internal draft/duplicate title that leaked.
+
+Job Description
+
+Function: Software Engineering → Full-Stack Development
+Skills: Guardrails, LLM, RAG
+
+Builds production AI agents that complete real customer tasks and hand back to people when needed; owns agent evaluation and containment evidence. Requires LLM apps, tool calling, RAG, guardrails.

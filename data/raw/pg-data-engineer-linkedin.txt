@@ -1,0 +1,36 @@
+Data Engineer
+Procter & Gamble
+Mumbai Metropolitan Region · Full-time · Entry Level · Job Number R000163861 · Posted ~4 days before 7 Dec 2026
+
+Job Location
+MUMBAI GENERAL OFFICE
+
+Job Description
+
+Support the development, testing, deployment, and maintenance of data applications under the guidance of experienced engineers.
+Write and test Python and SQL code to support data processing and analytics solutions on Azure.
+Assist in building and maintaining data pipelines using tools such as Spark, Databricks, and Azure Data Factory.
+Learn and follow engineering practices, including Agile, version control, CI/CD, code reviews, and testing.
+Help investigate data quality and application issues, document findings, and resolve assigned tasks with guidance.
+
+Job Qualifications
+
+Bachelor's degree in computer science, Engineering, Information Technology, or a related technical field, or equivalent practical experience.
+Fresh graduate or early-career professional with a strong technical foundation. Relevant internships, academic projects, or professional experience in programming or software development are a plus.
+Foundational programming skills in Python and SQL, with an understanding of data structures and databases.
+Basic understanding of data processing, data warehousing, and data quality concepts.
+Exposure through coursework, projects, or internships to Spark, Databricks, Azure, or data pipeline tools is a plus, but not required.
+Familiarity with Git and basic software testing practices is desirable.
+
+Ideal Candidate
+
+Analytical and detail-oriented, with strong problem-solving skills and an interest in Data & Analytics.
+Self-motivated and eager to learn new technologies, apply feedback, and develop engineering skills.
+Collaborative, with clear verbal and written communication skills and the ability to work effectively across teams.
+Committed to delivering quality work through testing, documentation, and continuous improvement.
+
+Job Schedule
+Full time
+
+Job Segmentation
+Entry Level

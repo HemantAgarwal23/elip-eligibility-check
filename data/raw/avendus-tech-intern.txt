@@ -1,0 +1,35 @@
+Technology - Intern
+Avendus
+Mumbai Metropolitan Region · Internship · Posted ~5 days before 7 Dec 2026
+
+We're hiring Technology Interns at Avendus!
+
+Join the Technology Team and work on real projects, not mock assignments.
+
+Location: Mumbai, BKC (Work from Office)
+Duration: 6 months (January to June 2027)
+Openings: Multiples
+
+What you could work on:
+
+- Python automation and data (APIs, Pandas, openpyxl)
+- Infrastructure and operations (SQL, backup/restore, scripting, monitoring)
+- Full stack development (React + Python)
+- AI platforms and tools (RAG, GenAI, Agentic AI)
+- Cloud Security
+
+You'll be matched to projects based on your skills and interests, and you may rotate across areas.
+
+Who we're looking for:
+
+- Pursuing or recently completed B.E./B.Tech/MCA/M.Sc. in CS, IT or a related field
+- Strong in at least one of the areas above
+- Available to work from our Mumbai office
+- Curious, a problem-solver and a quick learner
+
+What you'll gain:
+
+- Hands-on experience in a regulated environment
+- Mentorship from senior technology leaders
+- Exposure to multiple technology domains
+- A possible full-time offer, subject to performance

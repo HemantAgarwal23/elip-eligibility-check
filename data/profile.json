@@ -1,0 +1,43 @@
+{
+  "name": "Hemant Agarwal",
+  "degree": "B.E.",
+  "branch": "Computer Science (Data Science)",
+  "college": "Dayananda Sagar College of Engineering, Bengaluru",
+  "education_start_year": 2023,
+  "graduation_year": 2027,
+  "degree_completed": false,
+  "experience_months": 0,
+  "location": "Bengaluru",
+  "open_to_locations": [
+    "Bengaluru",
+    "Gurugram",
+    "Delhi NCR",
+    "Pune",
+    "Mumbai",
+    "Remote"
+  ],
+  "open_to_types": [
+    "internship",
+    "full-time"
+  ],
+  "available_from": "immediately",
+  "skills": [
+    "Python",
+    "C++",
+    "SQL",
+    "JavaScript",
+    "TypeScript",
+    "FastAPI",
+    "PostgreSQL",
+    "Data Structures & Algorithms",
+    "LLMs",
+    "RAG",
+    "LangChain",
+    "Vector Databases",
+    "LLM Evaluation",
+    "Agentic Systems",
+    "Docker",
+    "Git",
+    "React"
+  ]
+}

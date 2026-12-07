@@ -1,0 +1,51 @@
+Software Engineer - Apprentice
+Bank of America
+Gurgaon, Hyderabad, Mumbai · 0-4 Years (Instahyre header)
+Status on source (Instahyre, checked 7 Dec 2026): This job is no longer accepting applications
+
+Job Description
+
+Function: Software Engineering → Backend Development, Full-Stack Development, Other Software Development
+Skills: .NET, Agile, C#, C++, Java, Python, Software
+
+The Global Technology division manages the critical systems and platforms that form the backbone of the company's retail, commercial and institutional businesses, as well as key support functions globally.
+
+We develop and deploy leading-edge technologies in areas such as mobile and online banking, payments processing, technology infrastructure, cybersecurity, risk and capital management, and enterprise data management.
+
+Responsibilities:
+
+In this role, you will ensure that software is developed to meet the functional, non-functional and compliance requirements, and solutions are well designed with maintainability, ease of integration and testing built in from the outset. Key tasks and responsibilities may include, but are not limited to:
+
+Gather and translate internal and external client requirements into technical design specifications, business process re-engineering.
+Code solutions and unit tests, and ensure the solution can be integrated successfully into the internal banking applications and systems with clear, robust and well-tested interfaces.
+Participate and contribute to delivery/release (CI/CD) events, e.g., branching timelines, pull requests, issue triage, merge/conflict resolution and release notes.
+Document the models and findings, and support data collation and processing that is helpful in development and delivery.
+Perform proof of concept to implement new ideas or mitigate risk.
+Ensure execution and delivery meets technology's expectations in terms of functionality, quality, performance, reliability and timelines.
+Work with global development teams and business partners across APAC, EMEA and AMRS, and translate business/functional requirements for banking, trading, markets, etc.
+Identify, escalate and resolve incidents and issues.
+
+Requirements:
+
+Educational Qualifications: Eligible final-year students from the Class of 2027 only.
+Degree Type: BTech, B.E.
+Major Specialization: Computer Science, Computer Engineering, Information Technology.
+CGPA: 70% in the last semester or CGPA of 7 on a scale of 10 in the last semester with no pending backlogs.
+Certifications: Good to have, if any.
+Work Experience: No work experience; freshers only.
+Foundational skills: Hands-on engagement in the full software lifecycle activities is expected. This includes requirements analysis, coding, testing and deployment.
+Fundamental knowledge and understanding of programming languages, data visualization tools, application frameworks, distributed systems and databases.
+Basic proficiency in at least one of the following programming languages: Java, C#/.NET, C++, Python.
+Experience in Agile methodology, process improvement, Excel and JIRA. Knowledge of Linux/Unix.
+
+Desired Skills:
+
+Good to have experience with developing frameworks and tools specific to AI/ML applications.
+Good to have familiarity with cloud platforms and development in cloud environments.
+
+Other Campus Eligibility Requirements:
+
+Students with Indian citizenship and residing in India.
+Students should be open to any roles that they are finally selected for, as deemed suitable in the interview/evaluation process.
+Students should be open to joining any of our five locations: Mumbai, Chennai, Gurugram, Hyderabad, or GIFT City. Not all campus roles are available in all locations. Location preference will not be given to students.
+Students must be open to working any shifts, including night shifts and rotational shifts, as per business or process requirements.

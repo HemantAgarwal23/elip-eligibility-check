@@ -1,0 +1,31 @@
+Junior FDE
+Synq AI
+Gurgaon · In office · Full Time · ₹50,000 – ₹70,000 · No equity · 1 year of exp (Wellfound header) · Posted ~4 days before 7 Dec 2026
+
+Junior Forward Deployed Engineer (FDE)
+
+Location: Gurugram, with visits to customer sites
+Type: Full-time
+Company: Synq AI
+
+Synq AI builds and deploys AI systems around real business workflows. Our engineers work directly with the people who use those systems: they learn how work gets done, build a focused solution, test it with real examples, and improve it after deployment.
+
+We're hiring a junior FDE who enjoys both engineering and talking to customers. You'll work closely with the founders and the delivery team.
+
+What you'll do
+
+Join customer discovery sessions and turn messy workflows into clear technical requirements.
+Build integrations, data pipelines, interfaces and AI features for a defined use case.
+Test answers and outputs against source records, handle failures, and document what the system can and cannot do.
+Help deploy and support systems in customer environments, including on-site work when needed.
+Speak with users, observe where the system falls short, and ship practical fixes.
+
+What we're looking for
+
+Strong Python fundamentals and comfort with SQL, APIs, Git and debugging.
+Experience building at least one working application, integration or AI project that others have used.
+Clear communication: you can explain a technical issue to a non-technical user and ask good questions before building.
+Care with customer data, access permissions and reliability.
+Willingness to visit customer sites and take responsibility for a solution after it goes live.
+
+Experience with retrieval systems, LLM evaluation, Docker, OCR or local model deployment is useful, but we care more about how you learn and solve problems. Recent graduates and candidates with up to two years of experience are welcome; a specific degree is not required.
