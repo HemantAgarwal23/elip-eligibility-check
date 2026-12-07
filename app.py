@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import logging
 from datetime import date
 from pathlib import Path
 
@@ -40,9 +41,8 @@ def highlight(jd: str, evidence: str | None) -> str:
     return f"<div style='white-space:pre-wrap;font-size:0.9rem;line-height:1.5'>{out}</div>"
 
 
-@st.cache_data(show_spinner=False)
 def live_extract(jd: str):
-    return extract(jd)
+    return extract(jd)     # extract() caches to .cache/<hash>.json, so reruns are instant (no st.cache_data: not picklable)
 
 
 @st.cache_data(show_spinner=False)
@@ -79,7 +79,8 @@ with tab_try:
                     with st.spinner("Reading the JD..."):
                         fields, meta = live_extract(jd)
                     st.session_state["live_jd"] = jd
-                except Exception:
+                except Exception as e:
+                    logging.getLogger("app").warning("live extraction failed: %s: %s", type(e).__name__, str(e)[:300])
                     st.warning("Live extraction is busy, try one of the examples.")
         if fields is not None:
             p = profile.model_copy(update={"graduation_year": int(grad), "degree_completed": done, "location": loc})

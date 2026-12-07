@@ -140,6 +140,8 @@ def _call_gemini(jd: str) -> tuple[JobFields, str]:
                 if e.code not in (429, 500, 503, 504):
                     raise
                 last = e
+                if e.code == 429 and "per day" in str(e).lower():
+                    break                      # daily quota gone: go straight to the fallback model
                 time.sleep(min(5 * 2 ** i, 60))
     raise RuntimeError(f"Gemini unavailable: {last}")
 

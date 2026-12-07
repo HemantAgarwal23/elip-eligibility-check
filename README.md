@@ -6,7 +6,7 @@ A small demo of an **eligibility gate that runs before ranking**: given a candid
 
 ![Try it: Google FDE intern is hidden, with the JD sentence that says why](docs/app_tryit.png)
 
-Demo: _link added after deploy_
+**Live demo: https://elip-eligibility-check.streamlit.app/**
 
 ## 1. The problem
 
@@ -63,6 +63,8 @@ Check eligibility **before** ranking, and explain every job that gets hidden. Wr
 ![My Elip picks: Elip's label next to the gate's decision](docs/app_picks.png)
 
 ## 5. Demo
+
+https://elip-eligibility-check.streamlit.app/
 
 - **Try it:** three example JDs load instantly; edit the profile (grad year, degree completed, location) to see the decision change. Pasting your own JD makes one live Gemini call.
 - **My Elip picks:** all 20 jobs with Elip's label, the gate's decision and reason. Runs entirely from committed extractions ([data/extractions.json](data/extractions.json)), with no API calls.
